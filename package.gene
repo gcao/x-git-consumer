@@ -1,0 +1,5 @@
+^name "x/git-consumer"
+^version "0.1.0"
+^dependencies [
+  ($dep "x/core" "*" ^git "https://github.com/gcao/x-core.git" ^branch "main")
+]

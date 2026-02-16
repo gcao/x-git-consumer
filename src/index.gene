@@ -1,0 +1,5 @@
+(import version from "index" ^pkg "x/core")
+
+(fn run []
+  (version)
+)
